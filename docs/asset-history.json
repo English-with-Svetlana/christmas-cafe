@@ -1,0 +1,316 @@
+{
+  "retentionDays": 30,
+  "obsoleteByteLimit": 209715200,
+  "assets": {
+    "Fraunces-variable.177ff6c0f14e5550.ttf": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 360440
+    },
+    "background.c830e4c9035ceb7b.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 245376
+    },
+    "bowl.389865a4a6d01aeb.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 71000
+    },
+    "bread.faee8c584c5da8b4.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 57120
+    },
+    "bubble.89cb64008764d184.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 37986
+    },
+    "burger.556e701e5d77f280.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 105920
+    },
+    "cake.67026cd2472f40e8.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 112370
+    },
+    "candy-cane.7e667049c27cb54c.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 71192
+    },
+    "cheese.ebd21ad3d2252006.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 32730
+    },
+    "chocolate-machine.ab342b33d27e142c.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 62466
+    },
+    "chocolate-tub.44e7daf4610b5cbb.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 62090
+    },
+    "chocolate.2637650f74892561.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 68674
+    },
+    "cookie.b8402f7c5bf020d4.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 99080
+    },
+    "customer-1.7b08c28b91c4243f.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 97924
+    },
+    "customer-10.0dd9b1a57904bb69.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 134166
+    },
+    "customer-11.3987050f618b801d.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 135084
+    },
+    "customer-12.ad63cf4e521384be.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 158164
+    },
+    "customer-13.4bc616087fe08d59.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 190008
+    },
+    "customer-14.79fc647b51b1e8ad.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 134086
+    },
+    "customer-15.acaf6579664d2ea1.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 170448
+    },
+    "customer-2.3fef14f71c055585.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 126838
+    },
+    "customer-3.9feb9be20e652f2d.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 107084
+    },
+    "customer-4.d1f74bf23ef7d565.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 168756
+    },
+    "customer-5.701ce760aea6bde1.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 156970
+    },
+    "customer-6.5afbe87f76ea55e1.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 134048
+    },
+    "customer-7.3e3a725338ff169c.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 162464
+    },
+    "customer-8.d497e3f534fb1751.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 143028
+    },
+    "customer-9.b694f92e2a90870a.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 158956
+    },
+    "empty-cup.a14389b79d5bcd8f.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 59686
+    },
+    "empty-glass.2f7243e30aff4726.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 62380
+    },
+    "game.07e60972ec9ebe1e.js": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 39635
+    },
+    "game.7ced851278d6b2e2.js": {
+      "lastUsed": 1797669977728,
+      "obsoleteSince": 1797670497784,
+      "bytes": 36027
+    },
+    "game.9708ef989f66a58a.css": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 16883
+    },
+    "game.9bfd6f54c0740609.js": {
+      "lastUsed": 1797669977728,
+      "obsoleteSince": 1797670497784,
+      "bytes": 36684
+    },
+    "game.a3a22a06701cd2ad.js": {
+      "lastUsed": 1797669782543,
+      "obsoleteSince": 1797670497784,
+      "bytes": 36689
+    },
+    "ham.4b1af4743b762a37.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 43762
+    },
+    "hot-chocolate.67501abd74bee696.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 70140
+    },
+    "hot-dog.0fe66f65f3bedb0e.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 76452
+    },
+    "juice-dispenser.27e0eaa3810f36fe.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 52230
+    },
+    "milk-jug.e97204513b45737f.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 70398
+    },
+    "milk.99cdd2e08888f8c0.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 50122
+    },
+    "orange-juice.1e07bcc6146af6c4.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 47346
+    },
+    "oval-plate.ad91278325835718.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 34046
+    },
+    "oven.f568be0f79328a20.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 145814
+    },
+    "pancake.92fc269b9ab9dbe0.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 54906
+    },
+    "pizza.025e64d4fd01fb71.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 82006
+    },
+    "pour.3ebc9f90a3ccf759.mp3": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 127059
+    },
+    "raw-pizza.fed60c7205d92133.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 74268
+    },
+    "round-plate.823eb9bb4bfcc663.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 46292
+    },
+    "salad.ef0a1e21a9d73966.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 81080
+    },
+    "strawberry-tub.12797bfc7e4d945d.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 61128
+    },
+    "strawberry.d5cb7e6aa492ec0c.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 59898
+    },
+    "tea.5dc19cce42b062e1.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 64030
+    },
+    "teapot.c14307cdf1543ccb.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 64088
+    },
+    "tomatoes.5d29d0d2e8ef9ce4.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 49502
+    },
+    "tray.414e50b26bfe8ea0.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 71516
+    },
+    "ui-button.4960a3142b8dcb51.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 30852
+    },
+    "ui-panel-horizontal.db5d11036b82e31a.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 64602
+    },
+    "ui-panel-square.889e0602c5ddfb7c.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 160152
+    },
+    "ui-trophy.08b82445e3df33b8.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 55068
+    },
+    "vanilla-tub.6173b712e3463f4d.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 51172
+    },
+    "vanilla.b1d80cf1cb30a696.webp": {
+      "lastUsed": 1797671038186,
+      "obsoleteSince": null,
+      "bytes": 49974
+    }
+  }
+}
